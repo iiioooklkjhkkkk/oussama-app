@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>ملاحظاتي</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <header class="sidebar-header">
+        <h1>ملاحظاتي</h1>
+        <button id="themeToggle" class="icon-btn" title="تبديل الوضع الليلي">🌓</button>
+      </header>
+      <div class="sidebar-actions">
+        <input id="searchBox" type="text" placeholder="بحث..." class="search-input">
+        <button id="newNoteBtn" class="primary-btn">+ ملاحظة جديدة</button>
+      </div>
+      <ul id="notesList" class="notes-list"></ul>
+      <div class="sidebar-footer">
+        <button id="exportBtn" class="footer-btn">تصدير</button>
+        <button id="importBtn" class="footer-btn">استيراد</button>
+        <input type="file" id="importFile" accept=".json" hidden>
+      </div>
+    </aside>
+    <main class="content">
+      <div id="welcome" class="welcome">
+        <h2>اختر ملاحظة لبدء التعديل</h2>
+      </div>
+      <div id="editor" class="editor hidden">
+        <div class="editor-header">
+          <input id="titleInput" type="text" placeholder="عنوان الملاحظة" class="title-input">
+          <div>
+            <button id="saveBtn" class="primary-btn">حفظ</button>
+            <button id="deleteBtn" class="danger-btn">حذف</button>
+          </div>
+        </div>
+        <textarea id="bodyInput" class="body-input" placeholder="اكتب ملاحظتك هنا..."></textarea>
+        <div class="editor-footer">
+          <span id="lastSaved">آخر حفظ: <span>-</span></span>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
